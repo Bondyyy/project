@@ -1,6 +1,6 @@
 # Instacart Data Warehouse & Reorder Prediction
 
-**Tác giả:** Bondy (Sinh viên ngành Hệ thống Thông tin - Trường Đại học Công nghệ Thông tin, ĐHQG-HCM)
+**Tác giả:** Bondy
 
 ## 📌 Tổng quan dự án (Project Overview)
 Dự án này xây dựng một hệ thống Data Warehouse hoàn chỉnh áp dụng kiến trúc **Medallion (Bronze - Silver - Gold)** trên SQL Server, kết hợp với xây dựng mô hình Machine Learning bằng **PySpark** để dự đoán khả năng mua lại sản phẩm (Reorder) của khách hàng. Nguồn dữ liệu sử dụng là bộ dữ liệu Instacart Online Grocery Basket Analysis.
@@ -8,7 +8,7 @@ Dự án này xây dựng một hệ thống Data Warehouse hoàn chỉnh áp d�
 ## 🏛️ Kiến trúc dữ liệu (Data Architecture)
 Hệ thống tuân thủ chặt chẽ kiến trúc Medallion với quy trình luân chuyển và làm sạch dữ liệu tự động, lưu trữ lịch sử xử lý thông qua bảng `load_audit`.
 
-![Data Architecture](img\Medallion.png)
+![Data Architecture](img/Medallion.png)
 
 ### 1. Nguồn dữ liệu (Source)
 Bộ dữ liệu gốc bao gồm các file CSV: `aisles`, `departments`, `products`, `orders`, `order_products__prior`, và `order_products__train`.
@@ -27,7 +27,7 @@ Bộ dữ liệu gốc bao gồm các file CSV: `aisles`, `departments`, `produc
 ## 🗄️ Sơ đồ thực thể kết nối (ERD)
 Dưới đây là sơ đồ thể hiện mối quan hệ giữa các bảng dữ liệu trong hệ thống phân phối bán lẻ:
 
-![Entity-Relationship Diagram](img\ERD.png)
+![Entity-Relationship Diagram](img/ERD.png)
 
 ## 🤖 Machine Learning (Dự đoán Reorder)
 Phân tích dữ liệu và huấn luyện mô hình được thực hiện bằng **PySpark** (`run.py`).
@@ -40,7 +40,7 @@ Phân tích dữ liệu và huấn luyện mô hình được thực hiện bằ
 ### Đánh giá mô hình (Model Evaluation)
 Mô hình đạt được hiệu suất phân loại khá tốt với các chỉ số chi tiết như sau:
 
-![Model Evaluation Metrics](img\Metrics.png)
+![Model Evaluation Metrics](img/Metrics.png)
 
 **Confusion Matrix (Ma trận nhầm lẫn):**
 * **True Positives (TP):** 3,426,448
